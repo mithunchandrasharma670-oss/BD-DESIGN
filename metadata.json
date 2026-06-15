@@ -1,0 +1,6 @@
+{
+  "name": "DesignBD AI",
+  "description": "DesignBD AI Workspace & Canva Template Library. Features 7 editable layout categories (Facebook, Story, Certificate, Banner...), instant database synthesis, search, filters, and local session analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
